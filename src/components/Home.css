@@ -1,0 +1,289 @@
+/* Base Container Styles - Elegant white background with subtle green accents */
+.home-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  color: #2d3748;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, #d8f3dcff 0%, #b7e4c7ff 100%);
+  box-shadow: 0 2px 10px rgba(116, 198, 157, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+/* Logo and Subtitle Styles */
+.logo-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #40916cff;
+  margin: 0;
+  text-shadow: 0 1px 2px rgba(64, 145, 108, 0.1);
+}
+
+.logo-subtitle {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #52b788ff;
+    margin-top: 2px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+  font-size: 0.95rem;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+.nav-item {
+  color: #40916cff;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-item:hover, .nav-item.active {
+  color: #52b788ff;
+  transform: translateY(-1px);
+}
+
+.nav-item:hover::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #74c69dff;
+  border-radius: 1px;
+}
+
+/* Navbar Buttons */
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.user-welcome {
+  font-size: 0.9rem;
+  color: #40916cff;
+  font-weight: 600;
+  margin-right: 15px;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.7);
+  padding: 6px 12px;
+  border-radius: 20px;
+  backdrop-filter: blur(5px);
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  box-shadow: 0 2px 8px rgba(116, 198, 157, 0.2);
+}
+
+.login-btn {
+  background: rgba(255, 255, 255, 0.9);
+  color: #40916cff;
+  border-color: #95d5b2ff;
+}
+
+.login-btn:hover {
+  background: #d8f3dcff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(116, 198, 157, 0.3);
+}
+
+.get-in-touch-btn {
+  background: linear-gradient(135deg, #52b788ff 0%, #40916cff 100%);
+  color: white;
+}
+
+.get-in-touch-btn:hover {
+  background: linear-gradient(135deg, #40916cff 0%, #52b788ff 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(64, 145, 108, 0.4);
+}
+
+/* Hero Section */
+.hero {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 6rem 2rem 4rem;
+  background: linear-gradient(135deg, rgba(216, 243, 220, 0.3) 0%, rgba(183, 228, 199, 0.2) 100%);
+}
+
+.hero-title {
+  font-size: 3.8rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: #40916cff;
+  line-height: 1.2;
+  text-shadow: 0 2px 4px rgba(64, 145, 108, 0.1);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  color: #52b788ff;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+/* Hero Action Buttons */
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.primary-cta {
+  background: linear-gradient(135deg, #52b788ff 0%, #40916cff 100%);
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 30px;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(82, 183, 136, 0.3);
+}
+
+.primary-cta:hover {
+  background: linear-gradient(135deg, #40916cff 0%, #52b788ff 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(82, 183, 136, 0.4);
+}
+
+.cta-link {
+    color: #52b788ff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 8px 0;
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.cta-link:hover {
+    color: #40916cff;
+    border-bottom-color: #74c69dff;
+    transform: translateX(5px);
+}
+
+/* Placeholder for the cards at the bottom (to visually match the screenshot) */
+.feature-cards-placeholder {
+    height: 300px; /* Example height to reserve space */
+    width: 100%;
+    /* Add a subtle background pattern or color here if desired to match the image's bottom section */
+    /* background: repeating-linear-gradient(45deg, #f9f9f9, #f9f9f9 10px, #ffffff 10px, #ffffff 20px); */
+}
+
+
+/* Modal Overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(64, 145, 108, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  backdrop-filter: blur(5px);
+}
+
+.modal {
+  background: linear-gradient(135deg, #ffffff 0%, #d8f3dcff 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 450px;
+  width: 100%;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(64, 145, 108, 0.2);
+  border: 1px solid #b7e4c7ff;
+}
+
+.close-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #95d5b2ff;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #74c69dff;
+  transform: rotate(90deg);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.section {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #d8f3dcff 0%, #b7e4c7ff 50%, #95d5b2ff 100%);
+  margin-top: 60px;
+  color: #40916cff;
+  box-shadow: 0 -5px 20px rgba(116, 198, 157, 0.1);
+}
+
+.section h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #40916cff;
+  text-shadow: 0 1px 3px rgba(64, 145, 108, 0.1);
+}
+
+.section p {
+  font-size: 1.1rem;
+  color: #52b788ff;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}

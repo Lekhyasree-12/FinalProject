@@ -1,0 +1,290 @@
+/* Borrower.css - Elegant Green Theme */
+
+/* --- CSS Variables (Elegant Green Palette) --- */
+:root {
+  --frosted-mint: #d8f3dcff;
+  --celadon: #b7e4c7ff;
+  --celadon-2: #95d5b2ff;
+  --mint-leaf: #74c69dff;
+  --mint-leaf-2: #52b788ff;
+  --sea-green: #40916cff;
+  --text-dark: #2d3748;
+  --text-medium: #4a5568;
+}
+
+.borrower-dashboard {
+  background: linear-gradient(135deg, var(--frosted-mint) 0%, var(--celadon) 100%);
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(64, 145, 108, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+.dashboard-header h1 {
+  font-size: 2.5rem;
+  color: var(--sea-green);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 4px rgba(64, 145, 108, 0.1);
+}
+
+.dashboard-header p {
+  color: var(--mint-leaf-2);
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--sea-green);
+  border-left: 5px solid var(--mint-leaf);
+  padding-left: 20px;
+  text-shadow: 0 1px 2px rgba(64, 145, 108, 0.1);
+}
+
+.loans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.loan-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  padding: 1.8rem;
+  box-shadow: 0 8px 25px rgba(116, 198, 157, 0.15);
+  border: 1px solid var(--celadon);
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+}
+
+.loan-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(116, 198, 157, 0.25);
+  border-color: var(--mint-leaf);
+}
+
+.loan-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 2px solid var(--frosted-mint);
+}
+
+.lender-name {
+    color: var(--sea-green);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.loan-amount {
+  color: var(--mint-leaf-2);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.loan-details p {
+    margin: 0.4rem 0;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.request-btn,
+.pay-btn {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+}
+
+/* Primary Green Button for Request */
+.request-btn {
+  background: linear-gradient(135deg, var(--mint-leaf-2) 0%, var(--sea-green) 100%);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(82, 183, 136, 0.3);
+  width: 100%;
+}
+
+.request-btn:hover {
+  background: linear-gradient(135deg, var(--sea-green) 0%, var(--mint-leaf-2) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(82, 183, 136, 0.4);
+}
+
+/* Green Button for Pay */
+.pay-btn {
+  background: linear-gradient(135deg, var(--mint-leaf) 0%, var(--mint-leaf-2) 100%);
+  color: white;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(116, 198, 157, 0.3);
+}
+
+.pay-btn:hover {
+  background: linear-gradient(135deg, var(--mint-leaf-2) 0%, var(--mint-leaf) 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(116, 198, 157, 0.4);
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+/* Color definitions */
+.status-badge.requested { 
+  background: #fef3c7; 
+  color: #d97706; 
+}
+.status-badge.approved { 
+  background: var(--celadon); 
+  color: var(--sea-green); 
+}
+.status-badge.completed { 
+  background: var(--celadon-2); 
+  color: var(--mint-leaf-2); 
+}
+.status-badge.rejected {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.empty-message {
+  color: #888;
+  text-align: center;
+  margin-top: 2rem;
+  grid-column: 1 / -1;
+  font-style: italic;
+}
+
+.payments h4 {
+  margin: 1.5rem 0 0.8rem 0;
+  font-weight: 700;
+  color: var(--mint-leaf-2); /* Primary Green */
+}
+
+/* --- FIX: Payment Item Layout --- */
+.payments-grid {
+  display: grid;
+  /* Use fixed column width for vertical stacking visibility */
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); 
+  gap: 10px;
+}
+
+.payment-item {
+  background: var(--frosted-mint);
+  padding: 10px;
+  border-radius: 8px;
+  /* Stack contents vertically */
+  display: flex;
+  flex-direction: column; 
+  align-items: flex-start;
+  text-align: left; /* Align text within the item */
+  font-size: 0.9rem;
+  transition: all 0.1s ease;
+}
+
+.payment-item span {
+    width: 100%; /* Ensure text fills the column */
+    margin-bottom: 2px;
+}
+
+.payment-item span:first-child {
+    font-weight: 600;
+    color: var(--sea-green);
+}
+
+.payment-item.pending {
+  background: #fef9e7;
+  border: 1px solid #fef3c7;
+}
+
+.payment-item.paid {
+  background: #e8f5e9;
+  border: 1px solid #c8e6c9;
+}
+
+.paid-status {
+  color: #16a34a;
+  font-weight: 700;
+  margin-top: 5px; /* Separate status from amount/month */
+  font-size: 0.8rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .borrower-dashboard { padding: 1rem; }
+    .loans-grid { grid-template-columns: 1fr; }
+    .payments-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
+}
+.home-btn {
+  background: var(--mint-leaf-2);
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: 0.3s ease;
+}
+
+.home-btn:hover {
+  background: var(--sea-green);
+  transform: translateY(-2px);
+}
+
+.logout-btn {
+  background: #dc3545;
+  color: white;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1rem;
+  margin-left: 10px;
+  transition: 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #c82333;
+  transform: translateY(-2px);
+}
